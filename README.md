@@ -38,6 +38,18 @@ See the [**Releases**](../../releases) section.
 
 - File: `crDroidAndroid-16.0-20260708-eqe-v12.11.zip`
 - Variant: **Vanilla** (no Google apps)
+  ## 🔒 Verify the download (SHA256)
+
+Before flashing, verify the downloaded file matches this hash. This confirms the file wasn't corrupted or tampered with during transfer.
+
+**File:** `crDroidAndroid-16.0-20260708-eqe-v12.11.zip`
+**SHA256:** `A02A31E2C2A05C46503DA2647AE5D619CCCE4F855E6DF0CF1CC2DD8E422DE05A`
+
+To check it:
+- **Windows (PowerShell):** `Get-FileHash .\crDroidAndroid-16.0-20260708-eqe-v12.11.zip -Algorithm SHA256`
+- **Linux/macOS:** `sha256sum crDroidAndroid-16.0-20260708-eqe-v12.11.zip`
+
+If the hash doesn't match, **do not flash** — re-download the file or open an issue.
 
 ---
 
