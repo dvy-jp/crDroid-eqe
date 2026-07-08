@@ -38,6 +38,9 @@ See the [**Releases**](../../releases) section.
 
 - File: `crDroidAndroid-16.0-20260708-eqe-v12.11.zip`
 - Variant: **Vanilla** (no Google apps)
+
+---
+
   ## 🔒 Verify the download (SHA256)
 
 Before flashing, verify the downloaded file matches this hash. This confirms the file wasn't corrupted or tampered with during transfer.
