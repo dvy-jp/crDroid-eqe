@@ -134,7 +134,6 @@ brunch eqe
 
 - Low-brightness flicker at high refresh rate
 - e-SIM
-- Powershare (reverse charging)
 
 Report device-specific issues to the **device maintainer**, not here — I only compiled the build.
 
